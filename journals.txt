@@ -1,0 +1,9 @@
+Suggested Journals for Publication:
+
+1. IEEE Transactions on Neural Networks and Learning Systems (Q2, IEEE, cost-effective with member discounts)
+2. Neural Networks (Q2, Elsevier)
+3. Knowledge-Based Systems (Q2, Elsevier)
+4. Pattern Recognition (Q3, Elsevier)
+5. Image and Vision Computing (Q3, Elsevier)
+
+Priority: 1, 2, 3, 4, 5
